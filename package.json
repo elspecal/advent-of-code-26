@@ -1,14 +1,15 @@
 {
   "name": "advent-of-code-26",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": "Miklós Csepella",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
+    "typescript": "^7.0.2"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
@@ -16,12 +17,5 @@
       "onFail": "download"
     }
   },
-  "packageManager": "pnpm@12.25.1",
-  "type": "module",
-  "devDependencies": {
-    "@types/node": "^26.6.11",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
-    "typescript": "^7.0.2"
-  }
+  "packageManager": "pnpm@12.25.1"
 }
