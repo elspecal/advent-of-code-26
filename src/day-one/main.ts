@@ -1,10 +1,9 @@
-import { readFileSync } from "node:fs";
+import { parseInput } from "../parseInput.ts";
 
-const rawIds = readFileSync(new URL("./input.txt", import.meta.url), "utf8").trim();
-const idsArr = rawIds.split("\n");
+const ids = parseInput(import.meta.dirname, "input.txt");
 const idCnt = new Map<string, number>();
 
-idsArr.forEach((id) => {
+ids.forEach((id) => {
   const cnt = idCnt.get(id) ?? 0;
   idCnt.set(id, cnt + 1);
 });
