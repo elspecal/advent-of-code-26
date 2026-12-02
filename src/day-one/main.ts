@@ -25,5 +25,4 @@ function multiplyAll(product: number, id: string) {
 const productOfTopThree = topThreeIds.reduce(multiplyAll, 1);
 const productOfBottomThree = bottomThreeIds.reduce(multiplyAll, 1);
 
-console.log("most common 3: ", productOfTopThree);
-console.log("least common 3: ", productOfBottomThree);
+export const solutions = [productOfTopThree, productOfBottomThree] as const;
