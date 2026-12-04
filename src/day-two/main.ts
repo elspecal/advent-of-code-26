@@ -6,7 +6,7 @@ const waypoints = { r: 0, o: 1, y: 2, g: 3, b: 4, v: 5 } as const;
 
 type Waypoint = keyof typeof waypoints;
 
-const program = parseInput(import.meta.dirname, "input.txt", "");
+const program = parseInput(import.meta.dirname, { split: true, sep: "" });
 
 function calcDistance(program: string[]) {
   const { distance } = program.reduce(

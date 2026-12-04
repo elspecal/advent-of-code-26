@@ -1,6 +1,6 @@
 import { parseInput } from "../parseInput.ts";
 
-const ids = parseInput(import.meta.dirname, "input.txt");
+const ids = parseInput(import.meta.dirname);
 const idCnt = new Map<string, number>();
 
 ids.forEach((id) => {
