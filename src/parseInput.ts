@@ -18,10 +18,7 @@ export function parseInput(
 ): string[];
 export function parseInput(dirname: string, options: { split: false; filename?: string }): string;
 export function parseInput(dirname: string): string[];
-export function parseInput(
-  dirname: string,
-  options: Options = { split: true, sep: "\n", filename: "input.txt" },
-) {
+export function parseInput(dirname: string, options: Options = { split: true, sep: "\n" }) {
   const parsed = readFileSync(join(dirname, options.filename || "input.txt"), "utf8").trim();
 
   return options.split ? parsed.split(options.sep) : parsed;

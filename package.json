@@ -4,6 +4,9 @@
   "license": "MIT",
   "author": "Miklós Csepella",
   "type": "module",
+  "scripts": {
+    "test": "node --test src/"
+  },
   "devDependencies": {
     "@types/node": "^26.6.11",
     "oxfmt": "^0.80.0",
