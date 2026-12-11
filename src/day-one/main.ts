@@ -1,4 +1,4 @@
-import { parseInput } from "../parseInput.ts";
+import { parseInput } from "../utils/parser.ts";
 
 const ids = parseInput(import.meta.dirname);
 const idCnt = new Map<string, number>();

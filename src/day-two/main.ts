@@ -1,4 +1,4 @@
-import { parseInput } from "../parseInput.ts";
+import { parseInput } from "../utils/parser.ts";
 
 const NUM_OF_WAYPOINTS = 6;
 
@@ -41,4 +41,4 @@ const sortedProgram = program.toSorted((a, b) => {
 const distance = calcDistance(program);
 const longestDistance = calcDistance(sortedProgram);
 
-export const solutions = [distance, longestDistance];
+export const solutions = [distance, longestDistance] as const;

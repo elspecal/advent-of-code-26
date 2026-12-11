@@ -1,6 +1,6 @@
 import assert from "node:assert";
 import test from "node:test";
-import { parseInput } from "../parseInput.ts";
+import { parseInput } from "../utils/parser.ts";
 import { countSquares, isAlignedSquare, isAnySquare } from "./squares.ts";
 
 interface TestCase {
