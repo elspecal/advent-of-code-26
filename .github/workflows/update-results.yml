@@ -4,6 +4,8 @@ on:
       - main
 jobs:
   run:
+    permissions:
+      contents: write
     name: run main
     runs-on: ubuntu-latest
     steps:
