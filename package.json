@@ -18,6 +18,11 @@
       "name": "pnpm",
       "version": "12.25.1",
       "onFail": "download"
+    },
+    "runtime": {
+      "name": "node",
+      "version": "^26",
+      "onFail": "download"
     }
   },
   "packageManager": "pnpm@12.25.1"
