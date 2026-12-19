@@ -1,6 +1,7 @@
 import assert from "node:assert";
 import test from "node:test";
-import { calcShortestInstruction } from "./barcodes.ts";
+import { calcShortestInstruction, countInstructions } from "./barcodes.ts";
+import { parseInput } from "../utils/parser.ts";
 
 const minimumCases: { barcode: string; expected: number }[] = [
   { barcode: "rgbrgbrgbr", expected: 3 },
@@ -14,10 +15,23 @@ const minimumCases: { barcode: string; expected: number }[] = [
     expected: 16,
   },
 ];
+const realInput = parseInput(import.meta.dirname);
 
-test("minimum number of instructions", () => {
-  assert.ok(minimumCases.length > 0, "no minimum case found!");
-  minimumCases.forEach(({ barcode, expected }, idx) => {
-    assert.strictEqual(calcShortestInstruction(barcode), expected, `minimum case #${idx}`);
+test("barcodes", (t) => {
+  t.test("minimum required instructions", (t) => {
+    t.test("puzzle examples", () => {
+      assert.ok(minimumCases.length > 0, "no minimum case found!");
+      minimumCases.forEach(({ barcode, expected }, idx) => {
+        assert.strictEqual(calcShortestInstruction(barcode), expected, `minimum case #${idx}`);
+      });
+    });
+    t.test("golden", (t) => {
+      t.test("distinct barcodes", () => {
+        assert.strictEqual(countInstructions(realInput), 8066);
+      });
+      t.test("one barcode", () => {
+        assert.strictEqual(calcShortestInstruction(realInput.join("")), 1959);
+      });
+    });
   });
 });
